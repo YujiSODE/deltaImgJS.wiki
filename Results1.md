@@ -28,3 +28,5 @@ __Figure 3.__ graph_B1.png.
 __Figure 4.__ graph_B2.png.  
 ![graph_c1](https://cloud.githubusercontent.com/assets/19919184/25563685/374dbe1a-2ddc-11e7-9253-7fbdb35853ff.png)  
 __Figure 5.__ graph_C1.png  
+![graph_c2](https://cloud.githubusercontent.com/assets/19919184/25563690/5336edae-2ddc-11e7-9e66-a736ae40f6ff.png)  
+__Figure 6.__ graph_C2.png
