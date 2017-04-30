@@ -8,9 +8,9 @@ This test was based on [`canvasFrm.html`](https://gist.github.com/YujiSODE/2e45d
 `y.result;`
 
 ## Table 1. comparison: Graph
-|       \\       | `graph_A1.png` | `graph_A2.png` | `graph_B1.png` | `graph_B2.png` | `graph_C1.png` | `graph_C2.png` |
-| -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
-| `graph_A1.png` | 
+| _p_-value | `graph_A1.png` | `graph_A2.png` | `graph_B1.png` | `graph_B2.png` | `graph_C1.png` | `graph_C2.png` |
+| --- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `graph_A1.png` | 1 | 1 | 0.79 | 0.755 | 0.893 | 0.87 |
 | `graph_A2.png` |
 | `graph_B1.png` |
 | `graph_B2.png` |
