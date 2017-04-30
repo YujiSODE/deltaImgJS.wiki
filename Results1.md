@@ -21,4 +21,8 @@ This test was based on [`canvasFrm.html`](https://gist.github.com/YujiSODE/2e45d
 ![graph_a1](https://cloud.githubusercontent.com/assets/19919184/25563612/428ce820-2dda-11e7-98a1-12e6ebdc693e.png)  
 __Figure 1.__ graph_A1.png.  
 ![graph_a2](https://cloud.githubusercontent.com/assets/19919184/25563631/024e7444-2ddb-11e7-8dcb-b2b1ad3f3bda.png)  
-__Figure 1.__ graph_A2.png.  
+__Figure 2.__ graph_A2.png.  
+![graph_b1](https://cloud.githubusercontent.com/assets/19919184/25563659/7b318784-2ddb-11e7-9eef-398f5756ceea.png)  
+__Figure 3.__ graph_B1.png.  
+![graph_b2](https://cloud.githubusercontent.com/assets/19919184/25563662/8ccfb95c-2ddb-11e7-89c0-e43465aeab8e.png)  
+__Figure 4.__ graph_B2.png.  
