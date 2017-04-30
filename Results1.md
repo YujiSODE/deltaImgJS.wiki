@@ -13,6 +13,6 @@ This test was based on [`canvasFrm.html`](https://gist.github.com/YujiSODE/2e45d
 | `graph_A1.png` | 1 | - | - | - | - | - | `graph_A1.png` |
 | `graph_A2.png` | 1 | 1| - | - | - | - | `graph_A2.png` |
 | `graph_B1.png` | 0.79 | 0.771 | 1 | - | - | - | `graph_B1.png` |
-| `graph_B2.png` | 0.755 | 0.779 | 1 |
-| `graph_C1.png` | 0.893 | 0.905 | 0.742 |
-| `graph_C2.png` | 0.87 | 0.902 | 0.734 |
+| `graph_B2.png` | 0.755 | 0.779 | 1 | 1 | - | - | `graph_B2.png` |
+| `graph_C1.png` | 0.893 | 0.905 | 0.742 | 0.75 | 1 | - | `graph_C1.png` |
+| `graph_C2.png` | 0.87 | 0.902 | 0.734 | 0.766| 1 | 1 | `graph_C2.png` |
