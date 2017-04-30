@@ -18,5 +18,5 @@ This test was based on [`canvasFrm.html`](https://gist.github.com/YujiSODE/2e45d
 | `graph_C1.png` | 0.893 | 0.905 | 0.742 | 0.75 | 1 | - | `graph_C1.png` |
 | `graph_C2.png` | 0.87 | 0.902 | 0.734 | 0.766| 1 | 1 | `graph_C2.png` |
 
-![graph_A1.png]()
-`graph_A1.png`
+![graph_a1](https://cloud.githubusercontent.com/assets/19919184/25563612/428ce820-2dda-11e7-98a1-12e6ebdc693e.png)  
+__Figure 1.__ graph_A1.png.  
