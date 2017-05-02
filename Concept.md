@@ -1,5 +1,5 @@
 # Concept
-__The main concept is that a value, estimated at a certain scanned area on a image,  
+__The main concept is that a value estimated at a certain scanned area on a image  
 is constant.__  
 This scanned area is expressed with its top left point `(x, y)` and its width `dx` and height `dy`.
 
