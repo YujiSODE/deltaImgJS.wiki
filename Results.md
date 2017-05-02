@@ -1,4 +1,4 @@
-# Results1
+# Results
 __deltaImgJS version 0.2__  
 These results were tested with Firefox 53.0 (32-bit) on ubuntu 14.04.  
 This test was based on [`canvasFrm.html`](https://gist.github.com/YujiSODE/2e45dc244220bb93d6b69ea247dbdc56).
