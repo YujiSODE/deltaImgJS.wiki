@@ -21,14 +21,14 @@ _p_-values
 | `graph_C2.png` | 0.87  | 0.902 | 0.734 | 0.766| 1 | 1 | `graph_C2.png` |
 
 ![graph_a1](https://cloud.githubusercontent.com/assets/19919184/25563612/428ce820-2dda-11e7-98a1-12e6ebdc693e.png)  
-__Figure 1.__ graph_A1.png.  
+__Figure 1. graph_A1.png.__  
 ![graph_a2](https://cloud.githubusercontent.com/assets/19919184/25563631/024e7444-2ddb-11e7-8dcb-b2b1ad3f3bda.png)  
-__Figure 2.__ graph_A2.png.  
+__Figure 2. graph_A2.png.__  
 ![graph_b1](https://cloud.githubusercontent.com/assets/19919184/25563659/7b318784-2ddb-11e7-9eef-398f5756ceea.png)  
-__Figure 3.__ graph_B1.png.  
+__Figure 3. graph_B1.png.__  
 ![graph_b2](https://cloud.githubusercontent.com/assets/19919184/25563662/8ccfb95c-2ddb-11e7-89c0-e43465aeab8e.png)  
-__Figure 4.__ graph_B2.png.  
+__Figure 4. graph_B2.png.__  
 ![graph_c1](https://cloud.githubusercontent.com/assets/19919184/25563685/374dbe1a-2ddc-11e7-9253-7fbdb35853ff.png)  
-__Figure 5.__ graph_C1.png  
+__Figure 5. graph_C1.png.__  
 ![graph_c2](https://cloud.githubusercontent.com/assets/19919184/25563690/5336edae-2ddc-11e7-9e66-a736ae40f6ff.png)  
-__Figure 6.__ graph_C2.png
+__Figure 6. graph_C2.png.__
